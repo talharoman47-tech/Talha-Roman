@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetSmart Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <div>Free shipping on orders over $49! | Same-day delivery in select areas</div>
+                <div>Find a store | Track order</div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-paw"></i>
+                    PetSmart
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for products, brands, and more...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="user-actions">
+                    <div class="action-item">
+                        <i class="far fa-user"></i>
+                        <span>Account</span>
+                    </div>
+                    <div class="action-item">
+                        <i class="far fa-heart"></i>
+                        <span>Wishlist</span>
+                    </div>
+                    <div class="action-item cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Cart</span>
+                        <div class="cart-count">3</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <div class="nav-container">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Shop Pet <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown">
+                            <a href="#" class="dropdown-item">Dogs</a>
+                            <a href="#" class="dropdown-item">Cats</a>
+                            <a href="#" class="dropdown-item">Fish</a>
+                            <a href="#" class="dropdown-item">Small Pets</a>
+                            <a href="#" class="dropdown-item">Reptiles</a>
+                            <a href="#" class="dropdown-item">Birds</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Food & Treats</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Toys & Accessories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Health & Wellness</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Grooming & Cleaning</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown">
+                            <a href="#" class="dropdown-item">Grooming</a>
+                            <a href="#" class="dropdown-item">Training</a>
+                            <a href="#" class="dropdown-item">Veterinary Services</a>
+                            <a href="#" class="dropdown-item">Pet Hotel</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Adoption</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Sale</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Everything Your Pet Needs</h1>
+            <p>From food to toys, grooming to training - we have it all at unbeatable prices!</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn pulse">Shop Now</a>
+                <a href="#" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section">
+        <h2 class="section-title">Shop By Category</h2>
+        <div class="categories">
+            <div class="category-card">
+                <div class="category-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">Dogs</h3>
+                    <p class="category-desc">Food, toys, beds, and more for your furry friend</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">Cats</h3>
+                    <p class="category-desc">Litter, scratchers, food, and toys for your feline</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1535591273668-578e31182c4f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">Fish & Aquatic Pets</h3>
+                    <p class="category-desc">Tanks, food, and accessories for your underwater friends</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1453369557867-410b6c6d18be?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">Small Pets</h3>
+                    <p class="category-desc">Habitats, food, and toys for rabbits, hamsters, and more</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section" style="background-color: var(--light);">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products">
+            <div class="product-card">
+                <div class="product-badge">Sale</div>
+                <div class="product-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1591946614720-90a587da4a36?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Premium Dog Food</h3>
+                    <div class="product-price">
+                        <span class="current-price">$24.99</span>
+                        <span class="original-price">$29.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1587300003388-59208cc962cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Cat Scratching Post</h3>
+                    <div class="product-price">
+                        <span class="current-price">$34.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-badge">New</div>
+                <div class="product-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Aquarium Starter Kit</h3>
+                    <div class="product-price">
+                        <span class="current-price">$89.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1559056199-5ef0f3175c18?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Small Pet Habitat</h3>
+                    <div class="product-price">
+                        <span class="current-price">$49.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="service-cards">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-cut"></i>
+                </div>
+                <h3 class="service-title">Grooming</h3>
+                <p class="service-desc">Professional grooming services to keep your pet looking and feeling their best.
+                </p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3 class="service-title">Training</h3>
+                <p class="service-desc">Obedience and behavior training to help your pet become a well-mannered
+                    companion.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-stethoscope"></i>
+                </div>
+                <h3 class="service-title">Veterinary Care</h3>
+                <p class="service-desc">Comprehensive veterinary services to keep your pet healthy and happy.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-hotel"></i>
+                </div>
+                <h3 class="service-title">Pet Hotel</h3>
+                <p class="service-desc">Safe and comfortable boarding for when you need to be away from your pet.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Shop</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Dogs</a></li>
+                    <li><a href="#">Cats</a></li>
+                    <li><a href="#">Fish</a></li>
+                    <li><a href="#">Small Pets</a></li>
+                    <li><a href="#">Reptiles</a></li>
+                    <li><a href="#">Birds</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Grooming</a></li>
+                    <li><a href="#">Training</a></li>
+                    <li><a href="#">Veterinary Services</a></li>
+                    <li><a href="#">Pet Hotel</a></li>
+                    <li><a href="#">Adoption</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Help</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+            <div class="footer-column newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get special offers, free giveaways, and pet care tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address">
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 PetSmart Clone. This is a demo site for educational purposes.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h2 class="cart-title">Your Cart</h2>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <div class="cart-item-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1591946614720-90a587da4a36?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80');">
+                </div>
+                <div class="cart-item-details">
+                    <div class="cart-item-title">Premium Dog Food</div>
+                    <div class="cart-item-price">$24.99</div>
+                    <div class="cart-item-actions">
+                        <button class="quantity-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="quantity-btn">+</button>
+                        <button class="remove-item">Remove</button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-item">
+                <div class="cart-item-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1587300003388-59208cc962cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80');">
+                </div>
+                <div class="cart-item-details">
+                    <div class="cart-item-title">Cat Scratching Post</div>
+                    <div class="cart-item-price">$34.99</div>
+                    <div class="cart-item-actions">
+                        <button class="quantity-btn">-</button>
+                        <span class="quantity">2</span>
+                        <button class="quantity-btn">+</button>
+                        <button class="remove-item">Remove</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cart-total">Total: $94.97</div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

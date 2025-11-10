@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="app-title">Weather Dashboard</h1>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search for a city..." id="search-input">
+                <button class="search-btn" id="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <div class="loader" id="loader">
+            <div class="loader-spinner"></div>
+            <p>Loading weather data...</p>
+        </div>
+
+        <div class="error-message" id="error-message">
+            City not found. Please try again.
+        </div>
+
+        <div class="main-content" id="main-content">
+            <div class="current-weather">
+                <h2 class="location" id="location">New York, US</h2>
+                <p class="date-time" id="date-time">Monday, June 12, 2023 10:30 AM</p>
+                
+                <div class="weather-main">
+                    <div class="weather-icon">
+                        <i class="fas fa-sun" id="weather-icon"></i>
+                    </div>
+                    <div>
+                        <span class="temperature" id="temperature">22</span>
+                        <button class="unit-toggle" id="unit-toggle">°C</button>
+                    </div>
+                </div>
+                
+                <p class="description" id="description">Sunny</p>
+                
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <i class="fas fa-wind detail-icon"></i>
+                        <span class="detail-text">Wind</span>
+                        <span class="detail-value" id="wind-speed">5 km/h</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-tint detail-icon"></i>
+                        <span class="detail-text">Humidity</span>
+                        <span class="detail-value" id="humidity">65%</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-temperature-low detail-icon"></i>
+                        <span class="detail-text">Feels Like</span>
+                        <span class="detail-value" id="feels-like">24°C</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-compress-alt detail-icon"></i>
+                        <span class="detail-text">Pressure</span>
+                        <span class="detail-value" id="pressure">1015 hPa</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-sun detail-icon"></i>
+                        <span class="detail-text">Sunrise</span>
+                        <span class="detail-value" id="sunrise">6:15 AM</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-moon detail-icon"></i>
+                        <span class="detail-text">Sunset</span>
+                        <span class="detail-value" id="sunset">8:30 PM</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="forecast">
+                <h3 class="section-title">5-Day Forecast</h3>
+                <div class="forecast-cards" id="forecast-cards">
+                    <!-- Forecast cards will be inserted here by JavaScript -->
+                </div>
+            </div>
+
+            <div class="hourly-forecast">
+                <h3 class="section-title">24-Hour Forecast</h3>
+                <div class="chart-container">
+                    <canvas id="hourly-chart"></canvas>
+                </div>
+            </div>
+
+            <div class="favorites">
+                <h3 class="section-title">Favorite Cities</h3>
+                <div class="favorites-list" id="favorites-list">
+                    <!-- Favorite cities will be inserted here by JavaScript -->
+                </div>
+                <button class="add-favorite" id="add-favorite">
+                    <i class="fas fa-plus"></i> Add Current City to Favorites
+                </button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Weather Dashboard &copy; 2023 | Developed with ❤️</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
